@@ -124,7 +124,6 @@ export default function Home() {
         }
     };
     recognition.onerror = (event) => {
-      console.error("Error de reconocimiento:", event.error);
       let errorMessage = `Error: ${event.error}`;
       if (event.error === 'not-allowed') {
         errorMessage = 'Permiso de micrófono denegado. Permite el acceso para usar el asistente.';
